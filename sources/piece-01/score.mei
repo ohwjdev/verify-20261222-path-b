@@ -73,6 +73,14 @@
                <p>Set the repeats and endings (P0004)</p>
             </changeDesc>
          </change>
+         <change n="6" isodate="2026-12-22">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0006)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -127,7 +135,7 @@
             <score xml:id="score-1">
                <scoreDef xml:id="scoreDef-1" keysig="2f" optimize="true">
                   <staffGrp xml:id="scoreDef-1-staffGrp-1">
-                     <staffDef xml:id="i2-staff1" n="1" lines="5" clef.shape="G" clef.line="2" keysig="1f" visible="false" meter.count="3" meter.unit="8">
+                     <staffDef xml:id="i2-staff1" n="1" lines="5" clef.shape="G" clef.line="2" visible="false" meter.count="3" meter.unit="8">
                         <label xml:id="scoreDef-1-label-1">Voice</label>
                         <instrDef xml:id="scoreDef-1-instrDef-1"/>
                      </staffDef>
@@ -438,7 +446,7 @@
             <score xml:id="score-2">
                <scoreDef xml:id="scoreDef-2" keysig="2f" optimize="true">
                   <staffGrp xml:id="scoreDef-2-staffGrp-1">
-                     <staffDef xml:id="scoreDef-2-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" keysig="1f" visible="false" meter.count="3" meter.unit="8">
+                     <staffDef xml:id="scoreDef-2-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" visible="false" meter.count="3" meter.unit="8">
                         <label xml:id="scoreDef-2-label-1">Voice</label>
                         <instrDef xml:id="scoreDef-2-instrDef-1"/>
                      </staffDef>
